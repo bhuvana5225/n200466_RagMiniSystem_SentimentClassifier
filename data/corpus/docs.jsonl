@@ -1,0 +1,27 @@
+{"id": "d0", "title": "VulcanGraph", "text": "It exposes a REST API on port 7787 by default. VulcanGraph is a property graph database with Gremlin-like traversal."}
+{"id": "d1", "title": "VulcanGraph", "text": "Bulk loads stream via CSV with a `vgraph load` command. Indexes can be created per label and property. It supports ACID transactions with snapshot isolation."}
+{"id": "d2", "title": "VulcanGraph", "text": "Users on forums discussed VulcanGraph tutorials and workshop schedules."}
+{"id": "d3", "title": "VulcanGraph", "text": "Users on forums discussed VulcanGraph tutorials and workshop schedules."}
+{"id": "d4", "title": "PoseidonFS", "text": "Audit logs are retained for 365 days. PoseidonFS is an object store optimized for large sequential writes. Data is erasure-coded with a 6+3 scheme by default."}
+{"id": "d5", "title": "PoseidonFS", "text": "It supports S3-compatible APIs and lifecycle policies. PoseidonFS uses a tiered cache with NVMe and RAM."}
+{"id": "d6", "title": "PoseidonFS", "text": "Users on forums discussed PoseidonFS tutorials and workshop schedules."}
+{"id": "d7", "title": "PoseidonFS", "text": "PoseidonFS community survey results will be published next quarter."}
+{"id": "d8", "title": "PoseidonFS", "text": "Users on forums discussed PoseidonFS tutorials and workshop schedules."}
+{"id": "d9", "title": "PoseidonFS", "text": "Users on forums discussed PoseidonFS tutorials and workshop schedules."}
+{"id": "d10", "title": "ANLP", "text": "AtlasNLP is a multilingual text processing suite. Models are packaged in ONNX format for portability. AtlasNLP has a rule-based fallback for rare tokens. This is commonly used in production."}
+{"id": "d11", "title": "Atlas NLP", "text": "Dictionaries are configured in `atlas.yml`."}
+{"id": "d12", "title": "Atlas NLP", "text": "It provides sentence splitting, NER, and lemmatization for 50+ languages."}
+{"id": "d13", "title": "AtlasNLP", "text": "AtlasNLP community survey results will be published next quarter."}
+{"id": "d14", "title": "ANLP", "text": "ANLP community survey results will be published next quarter."}
+{"id": "d15", "title": "ANLP", "text": "Users on forums discussed ANLP tutorials and workshop schedules."}
+{"id": "d16", "title": "CobaltAuth", "text": "It issues JWTs signed with rotating keys managed by a KMS. Revocation events are streamed via a Kafka topic named `cobalt.revocations`."}
+{"id": "d17", "title": "CobaltAuth", "text": "CobaltAuth supports PKCE for public clients. CobaltAuth acts as an OAuth2 provider tailored for internal microservices. Service-to-service auth uses mutual TLS and audience restrictions. This is commonly used in production."}
+{"id": "d18", "title": "CobaltAuth", "text": "CobaltAuth community survey results will be published next quarter."}
+{"id": "d19", "title": "CobaltAuth", "text": "CobaltAuth community survey results will be published next quarter."}
+{"id": "d20", "title": "CobaltAuth", "text": "CobaltAuth release notes mention minor UI tweaks and logging improvements."}
+{"id": "d21", "title": "CobaltAuth", "text": "CobaltAuth release notes mention minor UI tweaks and logging improvements."}
+{"id": "d22", "title": "AuroraCalc", "text": "AuroraCalc is a symbolic math library for polynomials. For large degrees, AuroraCalc switches to FFT-based multiplication."}
+{"id": "d23", "title": "Aurora Calc", "text": "It supports exporting expressions to LaTeX."}
+{"id": "d24", "title": "ACalc", "text": "It can factor polynomials over the integers and rationals. AuroraCalc exposes a Python API called `aurora.poly` for polynomial ops."}
+{"id": "d25", "title": "Aurora Calc", "text": "Users on forums discussed Aurora Calc tutorials and workshop schedules."}
+{"id": "d26", "title": "ACalc", "text": "ACalc community survey results will be published next quarter."}

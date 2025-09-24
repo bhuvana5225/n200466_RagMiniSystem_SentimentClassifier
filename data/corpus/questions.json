@@ -1,0 +1,270 @@
+[
+  {
+    "id": "q0",
+    "question": "State a key feature of VulcanGraph.",
+    "answers": [
+      "vulcangraph",
+      "property",
+      "graph",
+      "database",
+      "with",
+      "gremlin-like"
+    ]
+  },
+  {
+    "id": "q1",
+    "question": "State a key feature of VulcanGraph.",
+    "answers": [
+      "supports",
+      "acid",
+      "transactions",
+      "with",
+      "snapshot",
+      "isolation"
+    ]
+  },
+  {
+    "id": "q2",
+    "question": "State a key feature of VulcanGraph.",
+    "answers": [
+      "indexes",
+      "created",
+      "label",
+      "property"
+    ]
+  },
+  {
+    "id": "q3",
+    "question": "State a key feature of VulcanGraph.",
+    "answers": [
+      "bulk",
+      "loads",
+      "stream",
+      "with",
+      "vgraph",
+      "load"
+    ]
+  },
+  {
+    "id": "q4",
+    "question": "What is the default port for VulcanGraph?",
+    "answers": [
+      "7787",
+      "port 7787"
+    ]
+  },
+  {
+    "id": "q5",
+    "question": "State a key feature of PoseidonFS.",
+    "answers": [
+      "poseidonfs",
+      "object",
+      "store",
+      "optimized",
+      "large",
+      "sequential"
+    ]
+  },
+  {
+    "id": "q6",
+    "question": "State a key feature of PoseidonFS.",
+    "answers": [
+      "supports",
+      "s3-compatible",
+      "apis",
+      "lifecycle",
+      "policies"
+    ]
+  },
+  {
+    "id": "q7",
+    "question": "What erasure coding scheme is used by PoseidonFS?",
+    "answers": [
+      "6+3",
+      "6 + 3",
+      "6-3"
+    ]
+  },
+  {
+    "id": "q8",
+    "question": "State a key feature of PoseidonFS.",
+    "answers": [
+      "poseidonfs",
+      "uses",
+      "tiered",
+      "cache",
+      "with",
+      "nvme"
+    ]
+  },
+  {
+    "id": "q9",
+    "question": "State a key feature of PoseidonFS.",
+    "answers": [
+      "audit",
+      "logs",
+      "retained",
+      "days"
+    ]
+  },
+  {
+    "id": "q10",
+    "question": "State a key feature of AtlasNLP.",
+    "answers": [
+      "atlasnlp",
+      "multilingual",
+      "text",
+      "processing",
+      "suite"
+    ]
+  },
+  {
+    "id": "q11",
+    "question": "State a key feature of AtlasNLP.",
+    "answers": [
+      "provides",
+      "sentence",
+      "splitting",
+      "lemmatization",
+      "languages"
+    ]
+  },
+  {
+    "id": "q12",
+    "question": "In what format are AtlasNLP models packaged for portability?",
+    "answers": [
+      "ONNX",
+      "onnx"
+    ]
+  },
+  {
+    "id": "q13",
+    "question": "State a key feature of AtlasNLP.",
+    "answers": [
+      "atlasnlp",
+      "rule-based",
+      "fallback",
+      "rare",
+      "tokens"
+    ]
+  },
+  {
+    "id": "q14",
+    "question": "State a key feature of AtlasNLP.",
+    "answers": [
+      "dictionaries",
+      "configured",
+      "atlas.yml"
+    ]
+  },
+  {
+    "id": "q15",
+    "question": "State a key feature of CobaltAuth.",
+    "answers": [
+      "cobaltauth",
+      "oauth2",
+      "provider",
+      "tailored",
+      "internal",
+      "microservices"
+    ]
+  },
+  {
+    "id": "q16",
+    "question": "What token format does CobaltAuth issue for clients?",
+    "answers": [
+      "JWT",
+      "JWTs",
+      "jwt"
+    ]
+  },
+  {
+    "id": "q17",
+    "question": "State a key feature of CobaltAuth.",
+    "answers": [
+      "service-to-service",
+      "auth",
+      "uses",
+      "mutual",
+      "audience",
+      "restrictions"
+    ]
+  },
+  {
+    "id": "q18",
+    "question": "State a key feature of CobaltAuth.",
+    "answers": [
+      "cobaltauth",
+      "supports",
+      "pkce",
+      "public",
+      "clients"
+    ]
+  },
+  {
+    "id": "q19",
+    "question": "State a key feature of CobaltAuth.",
+    "answers": [
+      "revocation",
+      "events",
+      "streamed",
+      "kafka",
+      "topic",
+      "named"
+    ]
+  },
+  {
+    "id": "q20",
+    "question": "State a key feature of AuroraCalc.",
+    "answers": [
+      "auroracalc",
+      "symbolic",
+      "math",
+      "library",
+      "polynomials"
+    ]
+  },
+  {
+    "id": "q21",
+    "question": "State a key feature of AuroraCalc.",
+    "answers": [
+      "factor",
+      "polynomials",
+      "over",
+      "integers",
+      "rationals"
+    ]
+  },
+  {
+    "id": "q22",
+    "question": "State a key feature of AuroraCalc.",
+    "answers": [
+      "auroracalc",
+      "exposes",
+      "python",
+      "called",
+      "aurora.poly",
+      "polynomial"
+    ]
+  },
+  {
+    "id": "q23",
+    "question": "State a key feature of AuroraCalc.",
+    "answers": [
+      "large",
+      "degrees",
+      "auroracalc",
+      "switches",
+      "fft-based",
+      "multiplication"
+    ]
+  },
+  {
+    "id": "q24",
+    "question": "Which library exports expressions to LaTeX?",
+    "answers": [
+      "AuroraCalc",
+      "auroracalc"
+    ]
+  }
+]
